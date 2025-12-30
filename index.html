@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Huffman Text Compression</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Text Compression using Huffman Algorithm</h1>
+
+    <textarea id="inputText" placeholder="Enter text to compress"></textarea>
+
+    <div class="buttons">
+        <button onclick="compressText()">Compress</button>
+        <button onclick="decompressText()">Decompress</button>
+    </div>
+
+    <h3>Compressed Output</h3>
+    <textarea id="compressedText" readonly></textarea>
+
+    <h3>Decompressed Output</h3>
+    <textarea id="decompressedText" readonly></textarea>
+
+    <p id="stats"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
